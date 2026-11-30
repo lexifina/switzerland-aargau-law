@@ -8,9 +8,9 @@ Wie global-law misst, wie aktuell jedes Land ist: [global-law FRESHNESS.md](http
 
 ### Aargau: Systematische Sammlung (gesetzessammlungen.ag.ch) · `switzerland/aargau/acts`
 
-- Die amtliche Quelle zuletzt gelesen und jede Vorschrift hier mit ihr abgeglichen: **2026-11-29 05:29 UTC**.
+- Die amtliche Quelle zuletzt gelesen und jede Vorschrift hier mit ihr abgeglichen: **2026-11-30 05:30 UTC**.
 - Vorschriften hier: 394; aktuell gegenüber der Quelle: 394; an der Quelle geändert seit der Fassung hier: 0; nicht mehr an der Quelle: 0.
 - In diesem Lesen mit der Quelle verglichen: 57 der 394 Vorschriften hier; die übrigen wurden in diesem Lesen nicht verglichen (siehe die Anmerkung der Prüfung).
-- Nicht veröffentlicht: 60 (hier vorhanden, an der Quelle nicht mehr: 60); ohne Grund: 0.
+- Nicht veröffentlicht: 62 (hier vorhanden, an der Quelle nicht mehr: 60, tritt später in Kraft: 2); ohne Grund: 0.
 
 Im Einzelnen: [monitoring/](monitoring/README.md). Für Programme: [data/checks/latest.json](data/checks/latest.json).
