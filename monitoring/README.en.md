@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Aargau only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-11-30 05:30 UTC, Aargau: systematic collection (gesetzessammlungen.ag.ch): 193 addresses read; 0 added, 0 changed, 0 removed; no change; 62 not published, 0 of them with no reason.
+**Last check:** 2026-12-01 05:40 UTC, Aargau: systematic collection (gesetzessammlungen.ag.ch): 169 addresses read; 0 added, 1 changed, 0 removed; changes found; 61 not published, 0 of them with no reason. Flags: `audit-disagrees`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Aargau: systematic collection (gesetzessammlungen.ag.ch)](https://gesetzessammlungen.ag.ch/) | `<act>/` | daily | 2026-11-30 05:30 UTC | no change | watched |
+| [Aargau: systematic collection (gesetzessammlungen.ag.ch)](https://gesetzessammlungen.ag.ch/) | `<act>/` | daily | 2026-12-01 05:40 UTC | changes found | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-01 05:37](checks/2026-12.md#ch-lexwork-aargau-20261201t053700z) | lexwork-aargau | 169 | 0 | 1 | 0 | 61 (0) | changes found `audit-disagrees` | — |
 | [2026-11-30 05:27](checks/2026-11.md#ch-lexwork-aargau-20261130t052734z) | lexwork-aargau | 193 | 0 | 0 | 0 | 62 (0) | no change | — |
 | [2026-11-29 05:26](checks/2026-11.md#ch-lexwork-aargau-20261129t052618z) | lexwork-aargau | 202 | 0 | 0 | 0 | 60 (0) | no change | — |
 | [2026-11-28 05:34](checks/2026-11.md#ch-lexwork-aargau-20261128t053430z) | lexwork-aargau | 196 | 0 | 1 | 0 | 61 (0) | changes found | — |
