@@ -6,18 +6,19 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Aargau: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-02 05:30 UTC, Aargau: Systematische Sammlung (gesetzessammlungen.ag.ch): 193 Adressen gelesen; 0 hinzugefügt, 2 geändert, 0 entfernt; Änderungen gefunden; 64 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-03 05:37 UTC, Aargau: Systematische Sammlung (gesetzessammlungen.ag.ch): 65 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 65 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `audit-disagrees`.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Aargau: Systematische Sammlung (gesetzessammlungen.ag.ch)](https://gesetzessammlungen.ag.ch/) | `<act>/` | täglich | 2026-12-02 05:30 UTC | Änderungen gefunden | beobachtet |
+| [Aargau: Systematische Sammlung (gesetzessammlungen.ag.ch)](https://gesetzessammlungen.ag.ch/) | `<act>/` | täglich | 2026-12-03 05:37 UTC | keine Änderung | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-03 05:35](checks/2026-12.md#ch-lexwork-aargau-20261203t053547z) | lexwork-aargau | 65 | 0 | 0 | 0 | 65 (0) | keine Änderung `audit-disagrees` | — |
 | [2026-12-02 05:27](checks/2026-12.md#ch-lexwork-aargau-20261202t052724z) | lexwork-aargau | 193 | 0 | 2 | 0 | 64 (0) | Änderungen gefunden | — |
 | [2026-12-01 05:37](checks/2026-12.md#ch-lexwork-aargau-20261201t053700z) | lexwork-aargau | 169 | 0 | 1 | 0 | 61 (0) | Änderungen gefunden `audit-disagrees` | — |
 | [2026-11-30 05:27](checks/2026-11.md#ch-lexwork-aargau-20261130t052734z) | lexwork-aargau | 193 | 0 | 0 | 0 | 62 (0) | keine Änderung | — |
