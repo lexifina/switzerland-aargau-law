@@ -1,12 +1,14 @@
 {
- "generated": "2026-12-02T06:33:34Z",
+ "generated": "2026-12-03T06:23:44Z",
  "latest": {
   "lexwork-aargau|switzerland/aargau/acts": {
    "attempt": 1,
    "audit": {
-    "examples": [],
-    "match_neither": 0,
-    "match_new": 5,
+    "examples": [
+     "585.113: 96% of the held version's words found in the collection's PDF"
+    ],
+    "match_neither": 1,
+    "match_new": 4,
     "match_old": 0,
     "method": "the collection's PDF of the act's current version (its pdf_link, a second rendering of the same text), its words against the words of the version held here (97% or more found = agrees)",
     "sampled": 5,
@@ -14,49 +16,51 @@
    },
    "census": {
     "checked": 57,
-    "current": 392,
+    "current": 394,
     "gone": 0,
     "held": 394,
     "not_at_source": 60,
     "out_of_scope": 9,
-    "pending": 2,
+    "pending": 0,
     "repo": 394,
     "source_in_scope": 394
    },
-   "check_id": "ch-lexwork-aargau-20261202T052724Z",
+   "check_id": "ch-lexwork-aargau-20261203T053547Z",
    "commits": null,
    "corpus": "switzerland/aargau/acts",
    "error": null,
-   "finished": "2026-12-02T05:30:51Z",
-   "flags": [],
-   "gap": 64,
+   "finished": "2026-12-03T05:37:14Z",
+   "flags": [
+    {
+     "detail": "1 of 5 read again by a second route disagree",
+     "flag": "audit-disagrees"
+    }
+   ],
+   "gap": 65,
    "note": "gesetzessammlungen.ag.ch: index of 463 acts (463 in force); held 394; 0 in force and in scope not held yet, 9 out of scope (land-use plans, concessions, directives, forms: as the builder), 60 published only as PDF; 57 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
-   "outcome": "changed",
+   "outcome": "no-change",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 193,
+   "requests": 65,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
-    "changed": [
-     "400.562",
-     "400.700"
-    ],
+    "changed": [],
     "removed": []
    },
    "snapshot": "463 entries, 463 in force (gesetzessammlungen.ag.ch)",
    "source": "lexwork-aargau",
-   "started": "2026-12-02T05:27:24Z",
+   "started": "2026-12-03T05:35:47Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
     "letters_check_dropped": {},
     "new": 0,
-    "nothing_new": 2,
+    "nothing_new": 0,
     "parts": [],
     "pdf_only": 0,
     "re_read": 0,
@@ -71,7 +75,7 @@
     "not_compared_why": null,
     "ok": true,
     "swept": 57,
-    "versions_checked": 246,
+    "versions_checked": 240,
     "versions_differ": 0
    }
   }
