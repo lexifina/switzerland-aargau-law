@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T06:28:05Z",
+ "generated": "2026-12-05T06:21:36Z",
  "latest": {
   "lexwork-aargau|switzerland/aargau/acts": {
    "attempt": 1,
@@ -23,13 +23,13 @@
     "repo": 394,
     "source_in_scope": 394
    },
-   "check_id": "ch-lexwork-aargau-20261204T053634Z",
+   "check_id": "ch-lexwork-aargau-20261205T053434Z",
    "commits": null,
    "corpus": "switzerland/aargau/acts",
    "error": null,
-   "finished": "2026-12-04T05:38:03Z",
+   "finished": "2026-12-05T05:35:58Z",
    "flags": [],
-   "gap": 63,
+   "gap": 60,
    "note": "gesetzessammlungen.ag.ch: index of 463 acts (463 in force); held 394; 0 in force and in scope not held yet, 9 out of scope (land-use plans, concessions, directives, forms: as the builder), 60 published only as PDF; 57 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "no-change",
    "published": {
@@ -47,7 +47,7 @@
    },
    "snapshot": "463 entries, 463 in force (gesetzessammlungen.ag.ch)",
    "source": "lexwork-aargau",
-   "started": "2026-12-04T05:36:34Z",
+   "started": "2026-12-05T05:34:34Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -68,7 +68,7 @@
     "not_compared_why": null,
     "ok": true,
     "swept": 57,
-    "versions_checked": 195,
+    "versions_checked": 183,
     "versions_differ": 0
    }
   }
