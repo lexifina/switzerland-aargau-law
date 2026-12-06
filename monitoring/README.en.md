@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Aargau only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-05 05:35 UTC, Aargau: systematic collection (gesetzessammlungen.ag.ch): 65 addresses read; 0 added, 0 changed, 0 removed; no change; 60 not published, 0 of them with no reason.
+**Last check:** 2026-12-06 05:45 UTC, Aargau: systematic collection (gesetzessammlungen.ag.ch): 65 addresses read; 0 added, 0 changed, 0 removed; no change; 60 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Aargau: systematic collection (gesetzessammlungen.ag.ch)](https://gesetzessammlungen.ag.ch/) | `<act>/` | daily | 2026-12-05 05:35 UTC | no change | watched |
+| [Aargau: systematic collection (gesetzessammlungen.ag.ch)](https://gesetzessammlungen.ag.ch/) | `<act>/` | daily | 2026-12-06 05:45 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-06 05:43](checks/2026-12.md#ch-lexwork-aargau-20261206t054304z) | lexwork-aargau | 65 | 0 | 0 | 0 | 60 (0) | no change | — |
 | [2026-12-05 05:34](checks/2026-12.md#ch-lexwork-aargau-20261205t053434z) | lexwork-aargau | 65 | 0 | 0 | 0 | 60 (0) | no change | — |
 | [2026-12-04 05:36](checks/2026-12.md#ch-lexwork-aargau-20261204t053634z) | lexwork-aargau | 65 | 0 | 0 | 0 | 63 (0) | no change | — |
 | [2026-12-03 05:35](checks/2026-12.md#ch-lexwork-aargau-20261203t053547z) | lexwork-aargau | 65 | 0 | 0 | 0 | 65 (0) | no change `audit-disagrees` | — |
