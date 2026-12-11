@@ -1,43 +1,25 @@
 {
- "generated": "2026-12-10T00:53:07Z",
+ "generated": "2026-12-11T15:07:21Z",
  "latest": {
   "lexwork-aargau|switzerland/aargau/acts": {
-   "attempt": 1,
-   "audit": {
-    "examples": [],
-    "match_neither": 0,
-    "match_new": 5,
-    "match_old": 0,
-    "method": "the collection's PDF of the act's current version (its pdf_link, a second rendering of the same text), its words against the words of the version held here (97% or more found = agrees)",
-    "sampled": 5,
-    "unreadable": 0
-   },
-   "census": {
-    "checked": 57,
-    "current": 394,
-    "gone": 0,
-    "held": 394,
-    "not_at_source": 60,
-    "out_of_scope": 9,
-    "pending": 0,
-    "repo": 394,
-    "source_in_scope": 394
-   },
-   "check_id": "ch-lexwork-aargau-20261210T000246Z",
+   "attempt": 8,
+   "audit": null,
+   "census": {},
+   "check_id": "ch-lexwork-aargau-20261211T150607Z",
    "commits": null,
    "corpus": "switzerland/aargau/acts",
-   "error": null,
-   "finished": "2026-12-10T00:04:14Z",
+   "error": "RuntimeError: switzerland-aargau-law: the builder's corpus.d could not be copied from the build machine",
+   "finished": "2026-12-11T15:06:10Z",
    "flags": [],
-   "gap": 63,
-   "note": "gesetzessammlungen.ag.ch: index of 463 acts (463 in force); held 394; 0 in force and in scope not held yet, 9 out of scope (land-use plans, concessions, directives, forms: as the builder), 60 published only as PDF; 57 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
-   "outcome": "no-change",
+   "gap": 0,
+   "note": null,
+   "outcome": "failed",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 65,
+   "requests": 0,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -45,32 +27,11 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": "463 entries, 463 in force (gesetzessammlungen.ag.ch)",
+   "snapshot": null,
    "source": "lexwork-aargau",
-   "started": "2026-12-10T00:02:46Z",
+   "started": "2026-12-11T15:06:07Z",
    "unexplained": 0,
-   "update": {
-    "left_for_next_check": 0,
-    "letters_check_dropped": {},
-    "new": 0,
-    "nothing_new": 0,
-    "parts": [],
-    "pdf_only": 0,
-    "re_read": 0,
-    "unreadable": 0
-   },
-   "verify": {
-    "cycle_days": 7,
-    "examples": [],
-    "held": 394,
-    "method": "each act compared this check (57 of 394: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from gesetzessammlungen.ag.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
-    "not_compared": {},
-    "not_compared_why": null,
-    "ok": true,
-    "swept": 57,
-    "versions_checked": 242,
-    "versions_differ": 0
-   }
+   "verify": null
   }
  },
  "schema": "lexifina-check/1"
