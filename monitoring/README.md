@@ -6,7 +6,7 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Aargau: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-22 15:06 UTC, Aargau: Systematische Sammlung (gesetzessammlungen.ag.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-26 21:24 UTC, Aargau: Systematische Sammlung (gesetzessammlungen.ag.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
@@ -18,6 +18,9 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-26 21:24](checks/2026-12.md#ch-lexwork-aargau-20261226t212415z) | lexwork-aargau | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-23 08:08](checks/2026-12.md#ch-lexwork-aargau-20261223t080854z) | lexwork-aargau | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-23 05:19](checks/2026-12.md#ch-lexwork-aargau-20261223t051933z) | lexwork-aargau | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-22 15:06](checks/2026-12.md#ch-lexwork-aargau-20261222t150636z) | lexwork-aargau | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-22 14:09](checks/2026-12.md#ch-lexwork-aargau-20261222t140913z) | lexwork-aargau | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-22 13:08](checks/2026-12.md#ch-lexwork-aargau-20261222t130852z) | lexwork-aargau | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
@@ -122,11 +125,6 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 | [2026-11-29 05:26](checks/2026-11.md#ch-lexwork-aargau-20261129t052618z) | lexwork-aargau | 202 | 0 | 0 | 0 | 60 (0) | keine Änderung | — |
 | [2026-11-28 05:34](checks/2026-11.md#ch-lexwork-aargau-20261128t053430z) | lexwork-aargau | 196 | 0 | 1 | 0 | 61 (0) | Änderungen gefunden | — |
 | [2026-11-27 05:36](checks/2026-11.md#ch-lexwork-aargau-20261127t053614z) | lexwork-aargau | 152 | 0 | 2 | 0 | 65 (0) | Änderungen gefunden | — |
-| [2026-11-26 05:34](checks/2026-11.md#ch-lexwork-aargau-20261126t053453z) | lexwork-aargau | 111 | 0 | 1 | 0 | 66 (0) | Änderungen gefunden | — |
-| [2026-11-25 05:28](checks/2026-11.md#ch-lexwork-aargau-20261125t052825z) | lexwork-aargau | 348 | 106 | 1 | 0 | 65 (0) | Änderungen gefunden | [308](https://github.com/lexifina/switzerland-aargau-law/compare/2c0ba20e1ae3...a01fc47b704f) |
-| [2026-11-24 14:26](checks/2026-11.md#ch-lexwork-aargau-20261124t142624z) | lexwork-aargau | 151 | 106 | 0 | 0 | 169 (0) | die Prüfung ist fehlgeschlagen | — |
-| [2026-11-24 12:53](checks/2026-11.md#ch-lexwork-aargau-20261124t125348z) | lexwork-aargau | 176 | 114 | 2 | 0 | 169 (0) | die Prüfung ist fehlgeschlagen | — |
-| [2026-11-24 11:50](checks/2026-11.md#ch-lexwork-aargau-20261124t115002z) | lexwork-aargau | 473 | 166 | 0 | 0 | 167 (0) | die Prüfung ist fehlgeschlagen | — |
 
 ## Selbst prüfen
 

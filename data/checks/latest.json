@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-22T15:08:09Z",
+ "generated": "2026-12-26T21:25:44Z",
  "latest": {
   "lexwork-aargau|switzerland/aargau/acts": {
-   "attempt": 9,
+   "attempt": 1,
    "audit": null,
    "census": {},
-   "check_id": "ch-lexwork-aargau-20261222T150636Z",
+   "check_id": "ch-lexwork-aargau-20261226T212415Z",
    "commits": null,
    "corpus": "switzerland/aargau/acts",
    "error": "RuntimeError: switzerland-aargau-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-22T15:06:39Z",
+   "finished": "2026-12-26T21:24:18Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "lexwork-aargau",
-   "started": "2026-12-22T15:06:36Z",
+   "started": "2026-12-26T21:24:15Z",
    "unexplained": 0,
    "verify": null
   }
